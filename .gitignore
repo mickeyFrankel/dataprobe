@@ -1,0 +1,4 @@
+# Ignore logs, compiled binaries, and temp files
+logs/
+*.o
+dataprobe
